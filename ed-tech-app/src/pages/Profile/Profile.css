@@ -1,0 +1,43 @@
+.profile-page {
+  padding: 30px;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+}
+
+.profile-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.profile-card {
+  background: white;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.profile-avatar {
+  width: 60px;
+  height: 60px;
+  background: #6b46c1;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-info p {
+  margin: 6px 0;
+}
+
+.loading {
+  padding: 20px;
+}
